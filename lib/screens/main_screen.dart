@@ -245,7 +245,7 @@ class AboutPage extends StatelessWidget {
             const Spacer(),
             const Center(
               child: Text(
-                'Copyright © 2026 Nama_NPM',
+                'Copyright by Fadlika_Rahman_24552011389',
                 style: TextStyle(color: appDeepGreen),
               ),
             ),

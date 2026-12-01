@@ -4,6 +4,10 @@ Aplikasi Flutter sederhana untuk melihat lokasi masjid di Kota Bandung. Project
 ini mencakup alur autentikasi, peta interaktif, daftar masjid, navigasi, dan
 halaman About.
 
+![Tampilan 1](gambar1.png)
+![Tampilan 2](gambar2.png)
+![Tampilan 3](gambar3.png)
+
 ## Fitur
 
 - Splash screen dan halaman login/register dengan validasi form.
