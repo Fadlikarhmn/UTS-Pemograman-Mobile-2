@@ -38,4 +38,3 @@ flutter test
   sebagai direktori nyata.
 - Peta membutuhkan koneksi internet. OpenStreetMap tile attribution ditampilkan
   di atas peta; gunakan tile server sesuai kebijakan penggunaan OpenStreetMap.
-- Ganti `Nama_NPM` pada halaman Tentang dengan nama dan NPM pemilik project.
