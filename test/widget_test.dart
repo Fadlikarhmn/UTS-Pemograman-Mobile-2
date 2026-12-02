@@ -65,13 +65,13 @@ void main() {
     expect(find.text('Lokasi masjid di Kota Bandung'), findsOneWidget);
   });
 
-  testWidgets('about page includes the required copyright placeholder', (
+  testWidgets('about page includes the required copyright attribution', (
     tester,
   ) async {
     await tester.pumpWidget(
       const MaterialApp(home: Scaffold(body: AboutPage())),
     );
 
-    expect(find.text('Copyright © 2026 Nama_NPM'), findsOneWidget);
+    expect(find.text('Copyright © Fadlika_Rahman_24552011389'), findsOneWidget);
   });
 }
